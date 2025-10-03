@@ -1,0 +1,5 @@
+.venv/
+begin.ipynb
+bi.csv
+test.ipynb
+random_forest_model.pkl
